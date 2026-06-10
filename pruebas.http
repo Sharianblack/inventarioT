@@ -1,0 +1,27 @@
+### 1. Obtener todos los productos (GET)
+GET http://localhost:8080/inventarioT_war_exploded/inventario/productos
+Accept: application/json
+
+### 2. Agregar un nuevo producto (POST)
+POST http://localhost:8080/inventarioT_war_exploded/inventario/productos
+Content-Type: application/json
+
+{
+  "id": 3,
+  "nombre": "Teclado Mecánico Razer",
+  "categoria": "Periféricos",
+  "precio": 150.00
+}
+
+### 3. Actualizar el precio del Mouse (PUT al ID 2)
+PUT http://localhost:8080/inventarioT_war_exploded/inventario/productos/2
+Content-Type: application/json
+
+{
+  "nombre": "Mouse Logitech MX Master 3",
+  "categoria": "Periféricos",
+  "precio": 115.50
+}
+
+### 4. Eliminar la Laptop (DELETE al ID 1)
+DELETE http://localhost:8080/inventarioT_war_exploded/inventario/productos/1
